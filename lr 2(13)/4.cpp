@@ -1,7 +1,6 @@
 #include <iostream>
 int main()
 {
-    setlocale(0, "");
     int x, x2, x3, x4, x5;
     std::cout << "x = ";
     std::cin >> x;
